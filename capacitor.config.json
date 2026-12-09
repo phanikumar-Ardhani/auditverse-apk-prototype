@@ -1,0 +1,6 @@
+{
+  "appId": "com.auditverse.aiacademy",
+  "appName": "AuditVerse AI Academy",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

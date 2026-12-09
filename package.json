@@ -1,0 +1,17 @@
+{
+  "name": "auditverse-ai-academy-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AuditVerse AI Academy static prototype packaged with Capacitor",
+  "scripts": {
+    "build": "node scripts/build-web.mjs",
+    "check": "node scripts/check-project.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/core": "7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.3"
+  }
+}
